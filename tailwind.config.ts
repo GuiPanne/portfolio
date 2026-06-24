@@ -9,8 +9,18 @@ const config: Config = {
   theme: {
     extend: {
       colors: {
-        background: "var(--background)",
-        foreground: "var(--foreground)",
+        bg:         "var(--bg)",
+        "bg-alt":   "var(--bg-alt)",
+        text:       "var(--text)",
+        muted:      "var(--muted)",
+        primary:    "var(--primary)",
+        secondary:  "var(--secondary)",
+        accent:     "var(--accent)",
+        soft:       "var(--soft)",
+      },
+      fontFamily: {
+        body:    ["var(--font-body)"],
+        heading: ["var(--font-heading)"],
       },
     },
   },
